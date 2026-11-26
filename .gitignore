@@ -1,0 +1,4 @@
+node_modules/
+.env
+agentforce-sessions.json
+agentforce-sessions.json.tmp
